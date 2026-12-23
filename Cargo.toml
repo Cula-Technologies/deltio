@@ -35,7 +35,7 @@ hyper-util = { version = "0.1", features = ["tokio"] }
 # MiMalloc does not currently cross-compile for `i686-unknown-linux-musl` target,
 # so we'll disable MiMalloc for x86 Linux for now.
 [target.'cfg(not(all(target_arch = "x86", target_os = "linux")))'.dependencies]
-mimalloc = { version = "0.1", default-features = false }
+mimalloc = { version = "3.7.3", default-features = false }
 
 [dev-dependencies]
 uuid = { version = "1", features = ["v4", "fast-rng"] }
